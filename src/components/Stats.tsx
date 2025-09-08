@@ -2,11 +2,11 @@ import Avatar from "./Avatar.tsx";
 import {useAppDispatch, useAppSelector} from "../app/hooks.ts";
 import {changeStats} from "../features/stats/statsSlice.ts";
 
-
 const Stats = () => {
     const dispatch = useAppDispatch();
-    const{name}=useAppSelector(state=>state.user)
-const{followers,following}= useAppSelector(state=>state.stats)
+    const {name} = useAppSelector(state => state.user);
+    const {followers,following} = useAppSelector(state => state.stats);
+
     return (
         <div className={'user-stats'}>
             <div>
